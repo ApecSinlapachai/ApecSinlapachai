@@ -60,6 +60,14 @@ Turns a screen recording (or 3 built-in synthetic workflows) into a structured *
 
 🔗 **[Try Live Workbench](https://apec-ai-portfolio.vercel.app/demos/screen-to-sop)** · 💬 **[Ask AI](https://apec-ai-portfolio.vercel.app/chat?scope=screen-to-sop-automation)** · 📂 **[Repository](https://github.com/ApecSinlapachai/screen-to-sop-automation)** · 📘 **[Swagger API Docs](https://screen-to-sop-api.onrender.com/docs)**
 
+<p align="center">
+  <a href="https://apec-ai-portfolio.vercel.app/demos/screen-to-sop">
+    <img src="https://raw.githubusercontent.com/ApecSinlapachai/screen-to-sop-automation/main/docs/assets/demo-60s.gif" alt="Screen-to-SOP & Automation Script Generator Live Workbench Demo" width="100%" />
+  </a>
+  <br />
+  <sub><em>Click preview to open Live Workbench — Browser Keyframes (0 Server RAM), Hardened Same-Origin SSE, Secret-to-.env Sanitizer &amp; AST-Verified Playwright/n8n Scripts</em></sub>
+</p>
+
 ---
 
 ## 🛠️ Featured Public Repositories
