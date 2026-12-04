@@ -80,7 +80,7 @@ Turns a screen recording (or 3 built-in synthetic workflows) into a structured *
 | **[screen-to-sop-automation](https://github.com/ApecSinlapachai/screen-to-sop-automation)** ([Live Demo](https://apec-ai-portfolio.vercel.app/demos/screen-to-sop)) | **Flagship #3 — Multimodal Screen-to-SOP & Verified Automation:** Browser `<canvas>` keyframes (`0` server video RAM), FastAPI SSE streaming, PDPA/secret-to-`.env` sanitizer, `ast.parse()` verification + self-repair, isolated `screen_to_sop.*` PG16 schema | `FastAPI SSE` · `Gemini Vision` · `Playwright` · `n8n` · `PG16` · **`40/40` Pytest · `12/12` Golden Eval · `0.00%` Leak** |
 | **[fast-lead-automation](https://github.com/ApecSinlapachai/fast-lead-automation)** | **Deterministic Automation — Knowing When Not to Use AI:** Concurrency-safe webhook intake, regex normalization, deduplication, and LINE Flex alerts (`$0/mo` SaaS overhead) | `Google Apps Script` · `n8n v2.0` · `LINE Messaging API` · `Node.js` · **`85/85` Automated Offline Tests** (`45 + 28 + 12`) |
 | **[agentic-media-pipeline](https://github.com/ApecSinlapachai/agentic-media-pipeline)** | **CLI Media Automation Pipeline:** Deterministic 0-dependency Python + FFmpeg CLI for silence removal, contact-sheet inspection, and `-16 LUFS` loudness normalization | `Python 3.9+ (0-dep stdlib)` · `FFmpeg / FFprobe` · Verified run: **`27:00 → 10:37`**, **`-41.8 dB → -20.1 dB`** |
-| **[ai-automation-til](https://github.com/ApecSinlapachai/ai-automation-til)** | **Public Engineering Notes (`TIL #001–#035`):** Technical build logs on AI systems, context engineering, multimodal SSE proxies, workflow reliability, and PowerShell QA gates | `AI Systems` · `Context Engineering` · `Automation Ops` · `PDPA/Secret QA` |
+| **[ai-automation-til](https://github.com/ApecSinlapachai/ai-automation-til)** | **Public Engineering Notes (`TIL #001–#036`):** Technical build logs on AI systems, context engineering, multimodal SSE proxies, workflow reliability, and PowerShell QA gates | `AI Systems` · `Context Engineering` · `Automation Ops` · `PDPA/Secret QA` |
 
 ---
 
@@ -92,7 +92,7 @@ flowchart LR
     Hub --> F2["Flagship #2: AI Agent Ops<br/>LangGraph + HITL/DLQ · 62.78% Cost Cut"]
     Hub --> F3["Flagship #3: Screen-to-SOP<br/>Gemini Vision + SSE + AST · 12/12 Eval"]
     Det["Deterministic Automation<br/>fast-lead-automation · 85/85 Tests"] --> Ops["Zero-LLM Ops & LINE Flex"]
-    TIL["Engineering Knowledge Base<br/>TIL #001-#035 · PDPA QA"] --> Pub["ai-automation-til"]
+    TIL["Engineering Knowledge Base<br/>TIL #001-#036 · PDPA QA"] --> Pub["ai-automation-til"]
 ```
 
 ---
