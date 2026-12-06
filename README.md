@@ -1,4 +1,4 @@
-# Hi, I'm Sinlapachai Kaeobunrueang (Apec) 👋
+﻿# Hi, I'm Sinlapachai Kaeobunrueang (Apec) 👋
 
 **AI & AI Automation Engineer**  
 *Building production Hybrid RAG systems, stateful AI Operations Agents, multimodal Screen-to-SOP pipelines, and deterministic workflow automation with measurable evaluation, PDPA guardrails & LLM cost control.*
@@ -92,7 +92,7 @@ flowchart LR
     Hub --> F2["Flagship #2: AI Agent Ops<br/>LangGraph + HITL/DLQ · 62.78% Cost Cut"]
     Hub --> F3["Flagship #3: Screen-to-SOP<br/>Gemini Vision + SSE + AST · 12/12 Eval"]
     Det["Deterministic Automation<br/>fast-lead-automation · 85/85 Tests"] --> Ops["Zero-LLM Ops & LINE Flex"]
-    TIL["Engineering Knowledge Base<br/>24 Atomic EN TILs · 7 Tech Domains"] --> Pub["ai-automation-til"]
+    TIL["Engineering Knowledge Base<br/>25 Atomic EN TILs · 7 Tech Domains"] --> Pub["ai-automation-til"]
 ```
 
 ---
